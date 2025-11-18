@@ -1,0 +1,23 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache
+cache/
+tmp/
+
+# Composer (if ever used)
+vendor/
+composer.lock
+
+# Node (if frontend libs used)
+node_modules/
+
+# Environment files
+.env
+.env.*
